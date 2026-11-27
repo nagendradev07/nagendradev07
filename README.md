@@ -1,24 +1,119 @@
-<h1 align="center">Hi 👋, I'm Nagendra Kumar</h1>
-<h3 align="center">A passionate AI engineer from India</h3>
+::: {align="center"}
+# Hi 👋, I'm Nagendra Kumar
 
-- 🌱 I’m currently learning **AI/ML**
+### Technology Professional \| IT Infrastructure \| Fintech \| Exploring AI/ML
 
-- 👨‍💻 All of my projects are available at [https://nagendradev07.framer.ai/](https://nagendradev07.framer.ai/)
-
-- 📝 I regularly write articles on [Upcoming Technology](Upcoming Technology)
-
-- 💬 Ask me about **Fintech**
-
-- 📫 How to reach me **nagendradev07@gmail.com**
-
-- 📄 Know about my experiences [https://nagendradev07.framer.ai/](https://nagendradev07.framer.ai/)
-
-- ⚡ Fun fact **Movies making**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://kaggle.com/https://www.kaggle.com/nagendradev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/nagendradev" height="30" width="40" /></a>
+```{=html}
+<p>
+```
+`<a href="https://github.com/nagendradev07">`{=html}
+`<img src="https://img.shields.io/badge/GitHub-nagendradev07-181717?style=for-the-badge&logo=github" alt="GitHub">`{=html}
+`</a>`{=html} `<a href="https://nagendradev07.framer.ai/">`{=html}
+`<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">`{=html}
+`</a>`{=html} `<a href="mailto:nagendradev07@gmail.com">`{=html}
+`<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">`{=html}
+`</a>`{=html}
+```{=html}
 </p>
+```
+:::
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+------------------------------------------------------------------------
+
+## 👨‍💻 About Me
+
+I am a technology professional with experience in IT infrastructure,
+networking, server and data center operations, insurance data
+operations, and fintech payment solutions. I have contributed to
+projects across banking, healthcare, and the hydrocarbon industry.
+
+I enjoy learning new technologies, exploring AI/ML, solving practical
+problems, and creating useful digital solutions. I am currently building
+my knowledge of AI/ML and adding projects to my portfolio.
+
+-   🌱 Currently learning **Artificial Intelligence and Machine
+    Learning**
+-   💼 Experience across **IT Infrastructure, Networking, Data
+    Operations, and Fintech**
+-   💳 Interested in **Digital Payments, POS/EDC systems, and QR payment
+    solutions**
+-   🧠 Exploring **Python, data science, and AI/ML tools**
+-   🎬 Fun fact: I enjoy **filmmaking and creative projects**
+-   🌐 Portfolio:
+    [nagendradev07.framer.ai](https://nagendradev07.framer.ai/)
+-   📫 Email: <nagendradev07@gmail.com>
+
+## 🧰 Skills & Areas of Experience
+
+**Professional experience**
+
+-   IT Infrastructure, Networking, and Troubleshooting
+-   Server and Data Center Operations
+-   Electrical Engineering and Power Control Devices
+-   Insurance Data Annotation, Validation, and Quality Checking
+-   Fintech, POS/EDC Deployment, and Digital Payment Solutions
+
+**Technologies I'm learning and exploring**
+
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,pandas,opencv,sklearn,tensorflow,pytorch,docker,aws,azure,git,github" alt="Technology icons" />`{=html}
+```{=html}
+</p>
+```
+## 🚀 Featured Projects
+
+Here are some places to explore my work:
+
+-   **[My GitHub
+    Repositories](https://github.com/nagendradev07?tab=repositories)**
+    --- Browse my public projects and experiments.
+-   **[My Portfolio](https://nagendradev07.framer.ai/)** --- Explore my
+    profile and work.
+
+```{=html}
+<!--
+To feature individual projects, replace the examples below with real public repository links.
+
+- [Project Name](https://github.com/nagendradev07/your-repository) — One-line description of what it does.
+- [Project Name](https://github.com/nagendradev07/your-repository) — One-line description of what it does.
+-->
+```
+## 📊 GitHub Analytics
+
+::: {align="center"}
+`<img height="170" src="https://github-readme-stats.vercel.app/api?username=nagendradev07&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub statistics">`{=html}
+
+`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nagendradev07&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages">`{=html}
+
+`<br>`{=html}
+
+`<img height="170" src="https://streak-stats.demolab.com?user=nagendradev07&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">`{=html}
+:::
+
+## 📈 Contribution & Commit Activity
+
+::: {align="center"}
+`<img src="https://github-readme-activity-graph.vercel.app/graph?username=nagendradev07&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution and commit activity graph">`{=html}
+:::
+
+## 📦 GitHub at a Glance
+
+::: {align="center"}
+`<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnagendradev07&query=%24.public_repos&label=Public%20repositories&logo=github&style=for-the-badge&color=181717" alt="Public repository count">`{=html}
+
+`<img src="https://img.shields.io/github/followers/nagendradev07?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers">`{=html}
+
+`<a href="https://github.com/nagendradev07?tab=repositories">`{=html}
+`<img src="https://img.shields.io/badge/Stars%20received-See%20GitHub%20stats-181717?style=for-the-badge&logo=github" alt="Stars received - see GitHub stats">`{=html}
+`</a>`{=html}
+:::
+
+------------------------------------------------------------------------
+
+::: {align="center"}
+### Thanks for visiting my profile! 👋
+
+**Always learning. Always exploring. Always building.**
+:::
